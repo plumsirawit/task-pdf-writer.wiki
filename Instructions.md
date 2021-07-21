@@ -6,10 +6,11 @@ Welcome to `task-pdf-writer`. The project is a website as a tool to write compet
 
 ## Contest Creation and Settings
 1. After you've registered, press the login button and enter your login information to continue.
-2. Press the plus button at the bottom-right corner of the screen to add a new contest, and wait for a few seconds, then a new contest will show up.
-3. Press the settings button next to a contest to go to the contest settings page.
-4. (optional, but recommended) Enter contest information and upload the contest logo.
-5. In the settings page, you can add or remove other users' permission to access the contest by clicking the corresponding buttons at the bottom-right corner and entering their user ids.
+2. Your login info will be shown at the bottom of the contests page.
+3. Press the plus button at the bottom-right corner of the screen to add a new contest, and wait for a few seconds, then a new contest will show up.
+4. Press the settings button next to a contest to go to the contest settings page.
+5. (optional, but recommended) Enter contest information and upload the contest logo.
+6. In the settings page, you can add or remove other users' permission to access the contest by clicking the corresponding buttons at the bottom-right corner and entering their user ids.
 
 ## Contest Assets
 1. Back to the contests page, you can click on the image button to access the assets page.
